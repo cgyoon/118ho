@@ -1,0 +1,121 @@
+article {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.teach {
+	/*background-color: khaki;*/
+	width: 30vw;
+	height: 80vh;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: -1;
+}
+
+.learn {
+	/*background-color: darkkhaki;*/
+	width: 70vw;
+	height: 80vh;
+	position: absolute;
+	top: 0;
+	left: 30vw;
+	z-index: -1;
+}
+
+.learn article {
+	background-color: #F2C5A0;
+}
+
+.desk1 {
+	position: absolute;
+	/*border: 1px solid red;*/
+	width: 80%;
+	height: 20%;
+	top: 15%;
+	left: 0%;
+}
+
+.desk2 {
+	width: 80%;
+	height: 20%;
+	position: absolute;
+	bottom: 15%;
+	left: 0%;
+}
+
+.desk3 {
+	width: 15%;
+	height: 70%;
+	position: absolute;
+	top: 15%;
+	right: 5%;
+}
+
+.enter {
+	/*background-color: saddlebrown;*/
+	width: 100vw;
+	height: 20vh;
+	position: absolute;
+	top: 80vh;
+	left: 0;
+}
+
+
+.depot {
+	background-color: #402B1A;
+	color: white;
+	width: 20%;
+	height: 80%;
+	position: absolute;
+	bottom: 0%;
+	left: 0%;
+}
+
+.door {
+	background-color: gray;
+	width: 20%;
+	height: 10%;
+	position: absolute;
+	bottom: 0%;
+	left: 25%;
+}
+
+.shelf {
+	background-color: #402B1A;
+	color: white;
+	width: 30%;
+	height: 50%;
+	position: absolute;
+	bottom: 0%;
+	right: 20%;
+}
+
+.tv {
+	background-color: black;
+	color: white;
+	width: 10%;
+	height: 30%;
+	position: absolute;
+	top: 10%;
+	right: 20%;
+}
+
+.board {
+	background-color: gray;
+	width: 10%;
+	height: 50%;
+	position: absolute;
+	bottom: 10%;
+	left: 20%;
+}
+
+.desk4 {
+	background-color: #F2C5A0;
+	width: 20%;
+	height: 30%;
+	position: absolute;
+	bottom: 10%;
+	right: 20%;
+}
